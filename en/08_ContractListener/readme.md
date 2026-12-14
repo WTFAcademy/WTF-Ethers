@@ -46,7 +46,7 @@ contract.once("eventName", function)
 
 ## Listening to the `USDT` Contract
 
-1. Declare the `provider`: Infura is a free ETH node provider. You need to apply for one before proceeding as we've established from Tutorial 1. [Apply here](app.infura.io).
+1. Declare the `provider`: Infura is a free ETH node provider. You need to apply for one before proceeding as we've established from Tutorial 1. [Apply here](https://app.infura.io).
 
   ```js
   const { ethers } = require("ethers");
