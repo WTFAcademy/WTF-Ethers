@@ -70,7 +70,7 @@ anvil
     //1.连接到foundry本地网络
 
     import { ethers } from "ethers";
-    const provider = new ethers.providers.JsonRpcProvider('<http://127.0.0.1:8545>')
+    const provider = new ethers.providers.JsonRpcProvider('http://127.0.0.1:8545')
     let network = provider.getNetwork()
     network.then(res => console.log(`[${(new Date).toLocaleTimeString()}]链接到网络${res.chainId}`))
     ```
